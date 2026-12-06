@@ -35,7 +35,10 @@ export const education: Entry[] = [
     organisation: "University of Technology Sydney",
     role: "Bachelor of Computing Science",
     date: "Expected Nov 2027",
-    bullets: ["Major: Enterprise Software Development", "GPA: 6.42/7.00"],
+    bullets: [
+      "Major: Enterprise Software Development",
+      "Grade: 86 WAM · Dean's List",
+    ],
   },
   {
     organisation: "Good Shepherd Lutheran College",
