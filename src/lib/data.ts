@@ -43,7 +43,7 @@ export const education: Entry[] = [
   {
     organisation: "Good Shepherd Lutheran College",
     role: "High School Diploma",
-    date: "Jan 2020 – Nov 2024",
+    date: "2020 – 2024",
     bullets: [
       "Grade: 92.10 ATAR",
       "Top of Grade: Digital Solutions, General Mathematics",
@@ -52,7 +52,7 @@ export const education: Entry[] = [
   {
     organisation: "TAFE Queensland",
     role: "Certificate 3 in Information Technology (ICT30120)",
-    date: "Jan 2022 – Sep 2023",
+    date: "2022 – 2023",
     bullets: ["Major: Cybersecurity"],
   },
 ]
