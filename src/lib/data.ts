@@ -33,27 +33,20 @@ export const experience: Entry[] = [
 export const education: Entry[] = [
   {
     organisation: "University of Technology Sydney",
-    role: "Bachelor of Computing Science",
+    role: "Bachelor of Computing Science (Enterprise Software Development)",
     date: "Expected Nov 2027",
-    bullets: [
-      "Major: Enterprise Software Development",
-      "Grade: 86 WAM · Dean's List",
-    ],
+    bullets: ["WAM: 86 · Dean's List"],
   },
   {
     organisation: "Good Shepherd Lutheran College",
     role: "High School Diploma",
     date: "2020 – 2024",
-    bullets: [
-      "Grade: 92.10 ATAR",
-      "Top of Grade: Digital Solutions, General Mathematics",
-    ],
+    bullets: ["ATAR: 92.10"],
   },
   {
     organisation: "TAFE Queensland",
-    role: "Certificate 3 in Information Technology (ICT30120)",
+    role: "Certificate 3 in Information Technology (Cybersecurity)",
     date: "2022 – 2023",
-    bullets: ["Major: Cybersecurity"],
   },
 ]
 

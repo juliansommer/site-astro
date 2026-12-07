@@ -4,7 +4,7 @@ export interface Entry {
   organisation: string
   role: string
   date: string
-  bullets: string[]
+  bullets?: string[]
   tech?: string[]
 }
 
