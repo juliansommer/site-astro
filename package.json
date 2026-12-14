@@ -11,12 +11,12 @@
     "format": "oxfmt"
   },
   "dependencies": {
-    "astro": "^7.4.14"
+    "astro": "^7.5.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@tailwindcss/vite": "^4.3.5",
-    "oxfmt": "^0.81.0",
+    "oxfmt": "^0.82.0",
     "tailwindcss": "^4.3.5",
     "typescript": "6.0.3"
   },
